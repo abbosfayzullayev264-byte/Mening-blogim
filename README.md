@@ -1,0 +1,2 @@
+# Mening-blogim
+Birinchi tajriba 
